@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="
+         http://www.springframework.org/schema/beans
+         http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<bean id="s1" class="com.model.Student">
+		<!-- <property name="marks">
+			<set>
+				<value>10</value>
+				<value>20</value>
+			</set>
+		</property> -->
+		<property name="details">
+			<map>
+				<entry key="color">
+					<list>
+						<value>white</value>
+						<value>blue</value>
+						<value>orange</value>
+						<value>green</value>
+					</list>
+				</entry>
+				<entry key="games">
+					<list>
+						<value>cricket</value>
+						<value>hockey</value>
+						<value>kabbadi</value>
+						<value>football</value>
+					</list>
+				</entry>
+			</map>
+		</property>
+		
+	</bean>
+		<!-- <bean id="s1" class="com.model.Student"> <constructor-arg type="int" 
+			value="10"/> <constructor-arg type="String" value="vaibhav"/> <constructor-arg 
+			type="String" value="pune"/> <constructor-arg type="double" value="90.20"/> 
+			</bean> -->
+
+		<!-- <bean id="s1" class="com.model.Student"> <property name="name" value="washim"></property> 
+			<property name="id" value="20"></property> </bean> -->
+
+		<!-- <bean id="s1" class="com.model.Student"> <property name="address" 
+			ref="a1"></property> </bean> <bean id="a1" class="com.model.Address"> <property 
+			name="line1" value="Mohor Apartment"/> <property name="line2" value="Karve 
+			Nagar"/> <property name="city" value="pune"/> <property name="state" value="Maharashtra"/> 
+			</bean> -->
+
+
+		<!-- <property name="marks" > <list> <value>10</value> <value>20</value> 
+			<value>30</value> </list> </property> -->
+
+		<!-- <property name="marks" value="10,20,30,40"></property> -->
+		<!-- <property name="addresses"> <list> <ref bean="a1" /> <ref bean="a2" 
+			/> </list> </property> </bean> 
+			<bean id="a1" class="com.model.Address"> <property 
+			name="line1" value="ABC Apartment"></property> </bean> <bean id="a2" class="com.model.Address"> 
+			<property name="line2" value="Kohinoor apartment"></property> </bean> -->
+
+</beans>
